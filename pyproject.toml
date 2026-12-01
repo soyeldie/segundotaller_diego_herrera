@@ -1,0 +1,17 @@
+[project]
+name = "taller2-diego-herrera"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "soyeldie", email = "“diegoherrera2016@gmail.com”" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+taller2-diego-herrera = "taller2_diego_herrera:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
